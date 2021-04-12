@@ -11,12 +11,7 @@
  # Créer une branche local à chaques etapes terminer 
 `git checkout -b [nom de la nouvelle branche]`
 
-ça prend la branche courante (``master``) et la créer dans une branche locale.
-
-
 Après avoir travailler et fait des commits, il  faut  créer cette branche en remote (Github)
-
-
 
 # Faire le pull request
 * sur Github: 
