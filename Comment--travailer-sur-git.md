@@ -19,6 +19,10 @@ Après avoir travailler et fait des commits, il  faut  créer cette branche en r
 
 
 # Faire le pull request
+* sur Github: 
+1. Pull request  en s'assurant être sur la bonne branches
+2. si satisfait fermer pull request 
+3. 
 
 sur GitHub,==> menu Pull request ==>  créer pull request (s'assurer que c'est bien [nom de la nouvelle branche] qu'on veux mettre dans master)
 
