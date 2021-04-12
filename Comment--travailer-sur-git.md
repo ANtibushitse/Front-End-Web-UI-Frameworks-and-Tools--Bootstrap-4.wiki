@@ -6,7 +6,7 @@
 
 # changer de branche locale
 
-`git chechout`[nom de la baranche pour changer de branche 
+`git chechout`[nom de la branche pour changer de branche 
 
  # Créer une branche local à chaques etapes terminer 
 `git checkout -b [nom de la nouvelle branche]`
