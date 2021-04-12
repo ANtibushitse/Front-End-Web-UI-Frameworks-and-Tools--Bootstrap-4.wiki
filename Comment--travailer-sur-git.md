@@ -1,14 +1,22 @@
-# créer une branche locale
+ Afin de  mieu faire la gestion du projet  il est préférable de : 
 
+# faire des commits réguliers sur la branche  locale et remote 
+* en locale `git commit`
+* en remote `git push -u origin [nom de la nouvelle branche]`
+
+# changer de branche locale
+
+`git chechout`[nom de la baranche pour changer de branche 
+
+ # Créer une branche local à chaques etapes terminer 
 `git checkout -b [nom de la nouvelle branche]`
 
 ça prend la branche courante (``master``) et la créer dans une branche locale.
 
-# pousser cette branche locale sur Github
 
 Après avoir travailler et fait des commits, il  faut  créer cette branche en remote (Github)
 
-`git push -u origin [nom de la nouvelle branche]`
+
 
 # Faire le pull request
 
