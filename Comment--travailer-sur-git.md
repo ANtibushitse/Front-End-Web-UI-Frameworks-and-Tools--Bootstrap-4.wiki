@@ -1,4 +1,4 @@
- Afin de  mieux faire la gestion du projet  il est préférable de : 
+#  Afin de  mieux faire la gestion du projet  il est préférable de : 
 
 1. se placer sur (`git checkout`) `master` et faire un `pull` afin de récuperer les derniers changement de origin/master (remote) vers master (local)
 2. créer une branche local pour le travail prévu:
@@ -49,15 +49,18 @@ git checkout master
 
 git checkout master
 
-// si jamais c'est le bordel sur master
-
+#  Si jamais le Network est désorfoné
 
 `git reset --hard`
-// end  
+  
 `git pull`
 
 `git checkout taskrunners`
-// t'assurer que tu n'a pas de changement en cours, si oui, tu les commits 
-`git merge master`
-// resoudre tout les conflit et ensuite 
+
+!!S'assurer que tu n'a pas de changement en cours, si oui, tu les commits!!
+
+`git merge master
+
+Resoudre tout les conflits dans  vsc et ensuite 
+
 `git push`
