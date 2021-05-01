@@ -43,4 +43,13 @@ Après avoir travailler et fait des commits, il  faut  créer cette branche en r
 
 # Faire le pull request
 
-
+git checkout master
+// si jamais c'est le bordel sur master
+git reset --hard
+// end  
+git pull
+git checkout taskrunners
+// t'assurer que tu n'a pas de changement en cours, si oui, tu les commits 
+git merge master
+// resoudre tout les conflit et ensuite 
+git push
