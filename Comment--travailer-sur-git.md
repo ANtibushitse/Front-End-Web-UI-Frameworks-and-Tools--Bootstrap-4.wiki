@@ -51,16 +51,16 @@ git checkout master
 
 #  Si jamais le Network est désorfoné
 
-`git reset --hard`
+1. `git reset --hard`
   
-`git pull`
+2. `git pull`
 
-`git checkout taskrunners`
+3. `git checkout taskrunners`
 
-!!S'assurer que tu n'a pas de changement en cours, si oui, tu les commits!!
+4. !!S'assurer que tu n'a pas de changement en cours, si oui, tu les commits!!
 
-`git merge master
+5. `git merge master
 
-Resoudre tout les conflits dans  vsc et ensuite 
+6. Resoudre tout les conflits dans  vsc et ensuite 
 
-`git push`
+7. `git push`
